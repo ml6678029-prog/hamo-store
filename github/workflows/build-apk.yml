@@ -1,4 +1,4 @@
-name: Build Hamo Store APK
+name:Hamo Store APK
 on: [workflow_dispatch]
 jobs:
   build:
